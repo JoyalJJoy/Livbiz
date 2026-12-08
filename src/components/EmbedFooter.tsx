@@ -38,9 +38,9 @@ export default function EmbedFooter() {
             <Phone size={13} aria-hidden />
             <span>8088 631 765</span>
           </a>
-          <a href="tel:8095797304" className={styles.link}>
+          <a href="tel:8151000895" className={styles.link}>
             <Phone size={13} aria-hidden />
-            <span>8095 797 304</span>
+            <span>8151 000 895</span>
           </a>
         </nav>
 

@@ -153,9 +153,9 @@ export default function Navbar() {
                   <Phone size={14} className={styles.phoneIcon} />
                   <span>8088631765</span>
                 </a>
-                <a href="tel:8095797304" className={styles.dropdownItem}>
+                <a href="tel:8151000895" className={styles.dropdownItem}>
                   <Phone size={14} className={styles.phoneIcon} />
-                  <span>8095797304</span>
+                  <span>8151000895</span>
                 </a>
                 <button type="button" className={styles.dropdownItem} onClick={openInquiry}>
                   <MessageSquare size={14} className={styles.phoneIcon} />
@@ -197,8 +197,8 @@ export default function Navbar() {
               <a href="tel:8088631765" className={styles.mobilePhone}>
                 8088 631 765
               </a>
-              <a href="tel:8095797304" className={styles.mobilePhone}>
-                8095 797 304
+              <a href="tel:8151000895" className={styles.mobilePhone}>
+                8151 000 895
               </a>
               <button type="button" className={styles.mobilePhone} onClick={openInquiry}>
                 Send an Inquiry

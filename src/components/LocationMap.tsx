@@ -49,7 +49,7 @@ export default function LocationMap() {
               </div>
               <div>
                 <p><a href="tel:8088631765" className={styles.contactLink}>8088 631 765</a></p>
-                <p><a href="tel:8095797304" className={styles.contactLink}>8095 797 304</a></p>
+                <p><a href="tel:8151000895" className={styles.contactLink}>8151 000 895</a></p>
               </div>
             </div>
 
